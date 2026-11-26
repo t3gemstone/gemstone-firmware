@@ -1,0 +1,58 @@
+This file lists where every firmware file in this repository comes from,
+its version and its licence. copy-firmware.sh installs the files listed on
+the "File:" lines, together with this file and the LICENCE.* files.
+
+When a file is updated, update its entry here in the same commit.
+
+--------------------------------------------------------------------------
+
+Driver: rtw88 - Realtek 802.11ac WLAN driver
+Hardware: RTL8822CS (SDIO)
+Boards: T3 Gemstone O1
+
+File: rtw88/rtw8822c_fw.bin
+Version: 9.9.15
+File: rtw88/rtw8822c_wow_fw.bin
+Version: 9.9.4
+
+Source: https://gitlab.com/kernel-firmware/linux-firmware.git
+Commit: 98c7d41b4cd98dceb75fd6837a57f61b9c7cf900 (2026-04-07)
+
+Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
+
+--------------------------------------------------------------------------
+
+Driver: btrtl - Realtek Bluetooth driver (through hci_uart)
+Hardware: RTL8822CS (UART)
+Boards: T3 Gemstone O1
+
+File: rtl_bt/rtl8822cs_fw.bin
+Version: 0x7C20
+File: rtl_bt/rtl8822cs_config.bin
+
+Source: https://gitlab.com/kernel-firmware/linux-firmware.git
+Commit: 98c7d41b4cd98dceb75fd6837a57f61b9c7cf900 (2026-04-07)
+Info: linux-firmware updated rtl8822cs_fw.bin to 0x0673 in fbf93476b789 and
+ reverted that update in 98c7d41b4cd9, so 0x7C20 is the current version even
+ though distribution packages built in between ship 0x0673.
+
+Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
+
+--------------------------------------------------------------------------
+
+Driver: wave5 - Chips&Media Wave5 video codec driver
+Hardware: Wave521c in TI J722S (AM67A)
+Boards: T3 Gemstone O1, BeagleY-AI
+
+File: cnm/wave521c_k3_codec_fw.bin
+Version: 1.0.8
+
+Source: https://git.ti.com/git/processor-firmware/ti-linux-firmware.git
+Commit: 8ec0c42b8ccf2c9e8bebfd7c4e03d93fed555442 (tag 11.02.11, 2025-12-10)
+Info: This is the commit that meta-ti (scarthgap) pins for its cnm-wave-fw
+ recipe.
+
+Licence: Redistributable, for use with Texas Instruments silicon only.
+ See LICENCE.cnm for details.
+
+--------------------------------------------------------------------------
